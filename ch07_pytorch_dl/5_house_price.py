@@ -126,6 +126,7 @@ def train_test(model,train_dataset,test_dataset,lr,epoch_num,batch_size, device)
             loss_value.backward()
             # 更新参数
             optimizer.step()
+            # 梯度清零
             optimizer.zero_grad()
 
             # 累计损失
